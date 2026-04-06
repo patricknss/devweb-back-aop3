@@ -2,7 +2,7 @@
 
 Implementação de processamento assíncrono para a página principal de um e-commerce no Brasil usando:
 
-- **Back-end:** C# (ASP.NET Core Minimal API)
+- **Back-end:** ASP.NET Core Minimal API
 - **Front-end:** JavaScript com `XMLHttpRequest`
 - **Formato de troca:** JSON
 - **Protocolo:** HTTP
@@ -10,12 +10,12 @@ Implementação de processamento assíncrono para a página principal de um e-co
 
 ## Estrutura
 
-- `src/InteropEcommerceBR/Program.cs`: API REST simulando múltiplos serviços.
+- `src/InteropEcommerceBR/Program.cs`: API REST
 - `src/InteropEcommerceBR/Services/CatalogService.cs`: dados mockados de catálogo, estoque e preços.
 - `src/InteropEcommerceBR/wwwroot/index.html`: página principal do e-commerce.
 - `src/InteropEcommerceBR/wwwroot/js/main.js`: requisições assíncronas via `XMLHttpRequest`.
 
-## Como executar (modo completo com API + front)
+## Como executar (API e front)
 
 ```bash
 cd src/InteropEcommerceBR
